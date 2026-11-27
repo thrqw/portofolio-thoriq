@@ -1,29 +1,40 @@
-// Mobile Menu Toggle
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
+// Initialize Lucide Icons
+lucide.createIcons();
 
-menuToggle.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
+// Initialize AOS Scroll Animations
+AOS.init({
+  once: true,
+  offset: 60,
+  duration: 750,
+  easing: 'ease-out-cubic'
 });
 
-document.querySelectorAll('.nav-links a').forEach((link) => {
+// Mobile Menu Toggle
+const menuBtn = document.getElementById('menuBtn');
+const navMenu = document.getElementById('navMenu');
+
+menuBtn.addEventListener('click', () => {
+  navMenu.classList.toggle('open');
+});
+
+document.querySelectorAll('.nav-menu a').forEach((link) => {
   link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
+    navMenu.classList.remove('open');
   });
 });
 
-// Case Study & Project Filter
-const filterButtons = document.querySelectorAll('.filter-btn');
-const projectCards = document.querySelectorAll('.project-card');
+// Filter Tabs for Case Studies & Projects
+const tabButtons = document.querySelectorAll('.tab-btn');
+const caseCards = document.querySelectorAll('.case-card');
 
-filterButtons.forEach((button) => {
-  button.addEventListener('click', () => {
-    filterButtons.forEach((btn) => btn.classList.remove('active'));
-    button.classList.add('active');
+tabButtons.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    tabButtons.forEach((b) => b.classList.remove('active'));
+    btn.classList.add('active');
 
-    const filter = button.getAttribute('data-filter');
+    const filter = btn.getAttribute('data-filter');
 
-    projectCards.forEach((card) => {
+    caseCards.forEach((card) => {
       const category = card.getAttribute('data-category');
       if (filter === 'all' || category === filter) {
         card.classList.remove('hidden');
@@ -34,16 +45,16 @@ filterButtons.forEach((button) => {
   });
 });
 
-// Copy Email Button
-const copyEmailBtn = document.getElementById('copyEmailBtn');
-const copyFeedback = document.getElementById('copyFeedback');
+// Copy Email Action
+const copyBtn = document.getElementById('copyBtn');
+const copyToast = document.getElementById('copyToast');
 
-copyEmailBtn.addEventListener('click', async () => {
-  const email = copyEmailBtn.getAttribute('data-email');
+copyBtn.addEventListener('click', async () => {
+  const email = copyBtn.getAttribute('data-email');
   try {
     await navigator.clipboard.writeText(email);
-    copyFeedback.textContent = `Copied to clipboard: ${email}`;
-  } catch (err) {
-    copyFeedback.textContent = `Email: ${email}`;
+    copyToast.textContent = `Copied to clipboard: ${email}`;
+  } catch (e) {
+    copyToast.textContent = email;
   }
 });
