@@ -437,7 +437,7 @@
     </section>
 
     <!-- CONTACT SECTION -->
-    <section id="contact" class="section border-top">
+       <section id="contact" class="section border-top">
       <div class="container contact-grid">
         <div class="contact-info reveal">
           <span class="section-index">05 / KONTAK</span>
@@ -466,7 +466,11 @@
             </a>
 
             <a href="https://www.linkedin.com/in/thoriq-wijaya/" target="_blank" rel="noopener" class="contact-row">
-              <div class="icon-box"><i data-lucide="linkedin"></i></div>
+              <div class="icon-box">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                  <path d="M6.94 8.5H3.56V19.5h3.38V8.5zM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94zM20.44 13.02c0-2.78-1.48-4.07-3.46-4.07-1.6 0-2.31.88-2.71 1.5V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.27-.66.87-1.35 1.89-1.35 1.33 0 1.86 1.02 1.86 2.51v5.87h3.38v-6.35z"/>
+                </svg>
+              </div>
               <div>
                 <span class="contact-label">LinkedIn</span>
                 <span class="contact-val">linkedin.com/in/thoriq-wijaya</span>
@@ -477,7 +481,10 @@
         </div>
 
         <form class="contact-form reveal" id="quickForm" style="--delay: 0.1s;">
-          <h3>Kirim Pesan Langsung</h3>
+          <div class="form-head">
+            <h3>Kirim Pesan Langsung</h3>
+            <span>Respons cepat via email / WA</span>
+          </div>
           <div class="form-group">
             <label for="senderName">Nama / Instansi</label>
             <input type="text" id="senderName" placeholder="Contoh: HRD PT Maju Bersama" required />
@@ -493,8 +500,8 @@
 
           <div class="form-actions">
             <button type="submit" class="btn-primary">
-              <span>Email (mailto)</span>
               <i data-lucide="send"></i>
+              <span>Kirim Email</span>
             </button>
             <button type="button" class="btn-secondary" id="sendWaBtn">
               <i data-lucide="message-circle"></i>
@@ -502,7 +509,7 @@
             </button>
             <button type="button" class="btn-secondary" id="copySummaryBtn">
               <i data-lucide="copy"></i>
-              <span>Salin Ringkasan</span>
+              <span>Salin Teks</span>
             </button>
           </div>
         </form>
