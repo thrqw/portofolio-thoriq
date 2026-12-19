@@ -3,21 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thoriq Wijaya — IT Support & UI/UX Frontend</title>
-  <meta name="description" content="Portofolio Thoriq Wijaya — Lulusan S1 Teknik Informatika dengan fokus pada IT Support, System Troubleshooting, dan UI/UX Frontend." />
-  
-  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <title>Thoriq Wijaya — Multimedia, IT Support & UI/UX Frontend</title>
+  <meta name="description" content="Portofolio Thoriq Wijaya — Lulusan S1 Teknik Informatika peminatan Multimedia (IPK 3,75/4,00), fokus pada IT Support, UI/UX Frontend, dan sistem RAG." />
+
+  <!-- Anti-flash theme init -->
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem("tw-theme");
+        const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = saved || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (_) {}
+    })();
+  </script>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
+
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
-  
+
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Subtle Custom Cursor -->
   <div class="cursor-dot" id="cursorDot"></div>
 
   <!-- Navigation -->
@@ -28,12 +39,21 @@
         <span class="brand-name">Thoriq Wijaya</span>
       </a>
 
-      <button class="menu-btn" id="menuBtn" aria-label="Buka Menu">
-        <i data-lucide="menu"></i>
-      </button>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Ganti Tema Gelap atau Terang" aria-pressed="false">
+          <i data-lucide="moon" class="icon-moon"></i>
+          <i data-lucide="sun" class="icon-sun"></i>
+          <span class="theme-label" id="themeLabel">Gelap</span>
+        </button>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Buka Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
 
       <nav class="nav-menu" id="navMenu">
         <a href="#expertise" class="nav-link">Keahlian</a>
+        <a href="#thesis" class="nav-link">Skripsi RAG</a>
         <a href="#experience" class="nav-link">Pengalaman</a>
         <a href="#education" class="nav-link">Pendidikan</a>
         <a href="#contact" class="nav-cta">
@@ -59,12 +79,12 @@
           </h1>
 
           <p class="hero-desc">
-            Saya <strong>Thoriq Wijaya</strong>, lulusan S1 Teknik Informatika Universitas Malikussaleh (IPK 3,68/4,00). Berfokus pada <strong>IT Support</strong>, <strong>System Troubleshooting</strong>, dan <strong>Frontend UI/UX</strong> dengan pendekatan kerja yang terstruktur dan komunikatif.
+            Saya <strong>Thoriq Wijaya</strong>, lulusan S1 Teknik Informatika Universitas Malikussaleh peminatan <strong>Multimedia</strong> (IPK 3,75/4,00). Berfokus pada <strong>IT Support</strong>, <strong>System Troubleshooting</strong>, dan <strong>Frontend UI/UX</strong> dengan komunikasi teknis yang rapi.
           </p>
 
           <div class="hero-actions">
-            <a href="#experience" class="btn-primary">
-              <span>Lihat Rekam Jejak</span>
+            <a href="#thesis" class="btn-primary">
+              <span>Lihat Skripsi RAG</span>
               <i data-lucide="arrow-down-right"></i>
             </a>
             <button type="button" class="btn-secondary" id="copyEmailBtn" data-email="thoriqwijay@gmail.com">
@@ -78,9 +98,9 @@
           <div class="profile-header">
             <img src="foto-thoriq.jpg" alt="Foto Profil Thoriq Wijaya" class="profile-img" />
             <div class="profile-meta">
-              <span class="mono-label">ID // 2026-GRAD</span>
+              <span class="mono-label">ID // MULTIMEDIA-2026</span>
               <h2>Thoriq Wijaya</h2>
-              <p>S1 Teknik Informatika</p>
+              <p>S1 Teknik Informatika • Multimedia</p>
             </div>
           </div>
 
@@ -88,7 +108,7 @@
             <div class="stat-item">
               <i data-lucide="graduation-cap"></i>
               <div>
-                <span class="stat-val">3,68 / 4,00</span>
+                <span class="stat-val">3,75 / 4,00</span>
                 <span class="stat-key">IPK Kumulatif</span>
               </div>
             </div>
@@ -116,17 +136,16 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-index">01 / KOMPETENSI</span>
-          <h2 class="section-title">Fokus Teknis & Perangkat Kerja</h2>
+          <h2 class="section-title">Fokus Teknis, Multimedia & Perangkat Kerja</h2>
         </div>
 
         <div class="bento-grid">
-          <!-- Card 1 -->
           <article class="bento-card spotlight-card reveal">
             <div class="card-icon">
               <i data-lucide="cpu"></i>
             </div>
             <h3>IT Support & Troubleshooting</h3>
-            <p>Diagnosa dan penanganan gangguan perangkat keras, konfigurasi jaringan Wi-Fi/LAN, DNS, driver, serta optimalisasi performa sistem operasi Windows.</p>
+            <p>Diagnosa perangkat keras, jaringan Wi-Fi/LAN, DNS, driver, serta optimalisasi performa sistem operasi Windows.</p>
             <div class="tag-list">
               <span>Windows OS</span>
               <span>Wi-Fi / LAN</span>
@@ -135,13 +154,12 @@
             </div>
           </article>
 
-          <!-- Card 2 -->
           <article class="bento-card spotlight-card reveal" style="--delay: 0.08s;">
             <div class="card-icon">
               <i data-lucide="layout-template"></i>
             </div>
-            <h3>UI/UX & Frontend Web</h3>
-            <p>Merancang hierarki informasi, alur pengguna yang ringkas, serta antarmuka web responsif yang mudah diakses untuk kebutuhan layanan digital.</p>
+            <h3>Multimedia, UI/UX & Frontend</h3>
+            <p>Merancang hierarki informasi, antarmuka web responsif, materi visual, serta video informasi layanan yang terstruktur.</p>
             <div class="tag-list">
               <span>HTML5 & CSS3</span>
               <span>JavaScript</span>
@@ -150,13 +168,12 @@
             </div>
           </article>
 
-          <!-- Card 3 -->
           <article class="bento-card spotlight-card reveal" style="--delay: 0.16s;">
             <div class="card-icon">
               <i data-lucide="file-check-2"></i>
             </div>
             <h3>Tata Kelola & Komunikasi Teknis</h3>
-            <p>Penyusunan SOP, dokumentasi administrasi, laporan pertanggungjawaban, serta koordinasi lintas tim dengan alur komunikasi yang jelas.</p>
+            <p>Penyusunan draf regulasi, administrasi kegiatan, LPJ, serta koordinasi lintas tim dengan alur kerja yang jelas.</p>
             <div class="tag-list">
               <span>Technical Writing</span>
               <span>Administrasi</span>
@@ -166,7 +183,6 @@
           </article>
         </div>
 
-        <!-- Tools Strip -->
         <div class="tools-bar reveal">
           <span class="mono-label">STACK & TOOLS:</span>
           <div class="tools-items">
@@ -174,7 +190,87 @@
             <span><i data-lucide="git-branch"></i> Git & GitHub</span>
             <span><i data-lucide="triangle"></i> Vercel</span>
             <span><i data-lucide="file-spreadsheet"></i> MS Office & Google Workspace</span>
-            <span><i data-lucide="pen-tool"></i> Canva & CapCut</span>
+            <span><i data-lucide="film"></i> Canva & CapCut</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THESIS / RAG SHOWCASE (ICON-DRIVEN) -->
+    <section id="thesis" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / SKRIPSI & SISTEM</span>
+          <h2 class="section-title">Sistem Tanya Jawab Edukasi Fikih Shalat Mazhab Syafi'i (RAG)</h2>
+        </div>
+
+        <div class="thesis-panel spotlight-card reveal">
+          <div class="thesis-top">
+            <div class="thesis-title-wrap">
+              <div class="icon-box icon-box-lg"><i data-lucide="book-open-check"></i></div>
+              <div>
+                <span class="mono-label">TUGAS AKHIR • PWA + FASTAPI + LLM LOKAL</span>
+                <h3>Perancangan dan Implementasi Sistem Tanya Jawab Edukasi Fikih Shalat Mazhab Syafi'i Berbasis Retrieval-Augmented Generation</h3>
+              </div>
+            </div>
+          </div>
+
+          <p class="thesis-desc">
+            Aplikasi web progresif (PWA) untuk menjawab pertanyaan fikih shalat berbasis rujukan kitab Mazhab Syafi'i (<em>Safinatun Najah</em>, <em>Taqrib</em>, dan <em>Fathul Qarib</em>) dengan membatasi jawaban pada konteks dokumen yang terambil guna menekan halusinasi model.
+          </p>
+
+          <div class="metrics-strip">
+            <div class="metric-box">
+              <i data-lucide="target"></i>
+              <div>
+                <span class="metric-val">70,00%</span>
+                <span class="metric-lbl">Precision@4</span>
+              </div>
+            </div>
+            <div class="metric-box">
+              <i data-lucide="activity"></i>
+              <div>
+                <span class="metric-val">91,97%</span>
+                <span class="metric-lbl">Cosine Similarity</span>
+              </div>
+            </div>
+            <div class="metric-box">
+              <i data-lucide="layers"></i>
+              <div>
+                <span class="metric-val">251 Chunks</span>
+                <span class="metric-lbl">Size 1000 • Overlap 200</span>
+              </div>
+            </div>
+            <div class="metric-box">
+              <i data-lucide="clipboard-check"></i>
+              <div>
+                <span class="metric-val">20 Kueri</span>
+                <span class="metric-lbl">Set Evaluasi Uji</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pipeline-grid">
+            <div class="pipe-step">
+              <span class="mono-label">01 / INGEST</span>
+              <strong>Chunking Corpus</strong>
+              <p>Ekstraksi & pemecahan kitab rujukan fikih Syafi'i.</p>
+            </div>
+            <div class="pipe-step">
+              <span class="mono-label">02 / VECTOR</span>
+              <strong>ChromaDB + E5</strong>
+              <p>Embedding <code>multilingual-e5-base</code> untuk pencarian semantik.</p>
+            </div>
+            <div class="pipe-step">
+              <span class="mono-label">03 / ORCHESTRATION</span>
+              <strong>LangChain & FastAPI</strong>
+              <p>Penyusunan konteks terstruktur & endpoint layanan.</p>
+            </div>
+            <div class="pipe-step">
+              <span class="mono-label">04 / GENERATION</span>
+              <strong>Qwen2.5:3b (PWA)</strong>
+              <p>Sintesis jawaban edukatif pada antarmuka mobile-ready.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -184,11 +280,10 @@
     <section id="experience" class="section border-top">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-index">02 / REKAM JEJAK</span>
+          <span class="section-index">03 / REKAM JEJAK</span>
           <h2 class="section-title">Pengalaman Magang, Organisasi & Relawan</h2>
         </div>
 
-        <!-- Filter Tabs -->
         <div class="filter-tabs reveal" role="tablist">
           <button class="tab-btn active" data-filter="all">Semua (6)</button>
           <button class="tab-btn" data-filter="magang">Kerja Praktek</button>
@@ -197,7 +292,6 @@
         </div>
 
         <div class="timeline-list" id="experienceList">
-          <!-- Item 1: UPT Bahasa -->
           <article class="timeline-item spotlight-card reveal" data-category="magang">
             <div class="timeline-meta">
               <span class="timeline-date">Sep 2024 – Jan 2025</span>
@@ -208,18 +302,17 @@
                 <div class="icon-box"><i data-lucide="globe"></i></div>
                 <div>
                   <h3>UPT Bahasa Universitas Malikussaleh</h3>
-                  <p class="timeline-sub">Lhokseumawe, Indonesia — UI/UX, Frontend & Operasional Layanan</p>
+                  <p class="timeline-sub">Lhokseumawe, Indonesia — UI/UX, Frontend & Multimedia Layanan</p>
                 </div>
               </div>
               <ul class="clean-list">
-                <li>Merancang antarmuka web profil digital UPT Bahasa untuk menyajikan layanan kebahasaan, informasi tes TOEFL, alur pendaftaran, dan direktori staf.</li>
-                <li>Menyederhanakan hierarki navigasi dan pembaruan jadwal layanan agar mahasiswa lebih cepat menemukan informasi administratif.</li>
-                <li>Memproduksi materi visual pendukung serta video informasi jadwal kegiatan untuk kanal publikasi resmi UPT Bahasa.</li>
+                <li>Merancang antarmuka web profil digital UPT Bahasa untuk layanan kebahasaan, informasi tes TOEFL, alur pendaftaran, dan direktori staf.</li>
+                <li>Menyederhanakan hierarki navigasi dan pembaruan jadwal layanan agar mahasiswa lebih cepat mengakses kebutuhan administratif.</li>
+                <li>Memproduksi materi visual pendukung serta video informasi layanan dan jadwal kegiatan untuk kanal publikasi.</li>
               </ul>
             </div>
           </article>
 
-          <!-- Item 2: DPM Teknik -->
           <article class="timeline-item spotlight-card reveal" data-category="organisasi">
             <div class="timeline-meta">
               <span class="timeline-date">2024 – 2025</span>
@@ -234,13 +327,12 @@
                 </div>
               </div>
               <ul class="clean-list">
-                <li>Mengkaji, merumuskan, dan menyusun draf peraturan serta produk legislasi mahasiswa tingkat Fakultas Teknik secara sistematis.</li>
-                <li>Menjalankan fungsi pengawasan, menampung aspirasi mahasiswa, dan berkoordinasi lintas komisi untuk menjaga tata kelola organisasi.</li>
+                <li>Mengkaji, merumuskan, dan menyusun draf peraturan serta produk legislasi mahasiswa Fakultas Teknik secara sistematis.</li>
+                <li>Menjalankan fungsi pengawasan, menampung aspirasi mahasiswa, dan berkoordinasi lintas komisi.</li>
               </ul>
             </div>
           </article>
 
-          <!-- Item 3: Ruang Legislatif -->
           <article class="timeline-item spotlight-card reveal" data-category="organisasi">
             <div class="timeline-meta">
               <span class="timeline-date">Mei 2025</span>
@@ -256,12 +348,11 @@
               </div>
               <ul class="clean-list">
                 <li>Merencanakan kebutuhan, estimasi anggaran, dan koordinasi vendor katering untuk pembicara, tamu undangan, panitia, dan peserta.</li>
-                <li>Mengatur distribusi logistik konsumsi di lapangan secara tepat waktu agar alur acara berjalan sesuai jadwal.</li>
+                <li>Mengatur distribusi logistik konsumsi di lapangan secara tepat waktu agar alur acara berjalan lancar.</li>
               </ul>
             </div>
           </article>
 
-          <!-- Item 4: Sekretaris Makrab -->
           <article class="timeline-item spotlight-card reveal" data-category="organisasi">
             <div class="timeline-meta">
               <span class="timeline-date">Des 2024</span>
@@ -276,13 +367,12 @@
                 </div>
               </div>
               <ul class="clean-list">
-                <li>Mengelola administrasi kesekretariatan meliputi proposal kegiatan, surat-menyurat resmi, notulensi rapat, hingga laporan pertanggungjawaban (LPJ).</li>
-                <li>Mengarsipkan data peserta, panitia, dan dokumen perizinan kegiatan secara terstruktur.</li>
+                <li>Mengelola administrasi kesekretariatan meliputi proposal, surat-menyurat resmi, notulensi rapat, dan laporan pertanggungjawaban (LPJ).</li>
+                <li>Mengarsipkan data peserta, panitia, serta dokumen perizinan kegiatan secara terstruktur.</li>
               </ul>
             </div>
           </article>
 
-          <!-- Item 5: Relawan Banjir Aceh -->
           <article class="timeline-item spotlight-card reveal" data-category="relawan">
             <div class="timeline-meta">
               <span class="timeline-date">Jan 2025</span>
@@ -297,13 +387,12 @@
                 </div>
               </div>
               <ul class="clean-list">
-                <li>Terjun langsung menyalurkan bantuan logistik dan kebutuhan darurat bagi warga terdampak di Aceh Utara dan Takengon.</li>
-                <li>Melakukan pendataan penerima manfaat serta pengemasan paket bantuan agar distribusi berjalan cepat dan tepat sasaran.</li>
+                <li>Menyalurkan bantuan logistik dan kebutuhan darurat bagi warga terdampak banjir di Aceh Utara dan Takengon.</li>
+                <li>Melakukan pendataan penerima manfaat serta pengemasan paket bantuan agar distribusi tepat sasaran.</li>
               </ul>
             </div>
           </article>
 
-          <!-- Item 6: Relawan Mangrove Lombok -->
           <article class="timeline-item spotlight-card reveal" data-category="relawan">
             <div class="timeline-meta">
               <span class="timeline-date">Mei 2024</span>
@@ -318,7 +407,7 @@
                 </div>
               </div>
               <ul class="clean-list">
-                <li>Berpartisipasi dalam penanaman bibit mangrove dan pelestarian ekosistem pesisir bersama pengelola kawasan dan panitia program.</li>
+                <li>Berpartisipasi dalam penanaman bibit mangrove dan pelestarian ekosistem pesisir bersama pengelola kawasan dan peserta program.</li>
               </ul>
             </div>
           </article>
@@ -330,7 +419,7 @@
     <section id="education" class="section border-top">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-index">03 / AKADEMIK</span>
+          <span class="section-index">04 / AKADEMIK</span>
           <h2 class="section-title">Pendidikan & Pertukaran Mahasiswa</h2>
         </div>
 
@@ -338,11 +427,11 @@
           <article class="edu-card spotlight-card reveal">
             <div class="edu-top">
               <span class="mono-label">SEPT 2022 – NOV 2026</span>
-              <span class="gpa-pill">IPK 3,68 / 4,00</span>
+              <span class="gpa-pill">IPK 3,75 / 4,00</span>
             </div>
             <h3>Universitas Malikussaleh</h3>
-            <p class="edu-degree">S1 Teknik Informatika — Lhokseumawe, Indonesia</p>
-            <p class="edu-note">Menyelesaikan studi sarjana dengan fokus pada rekayasa perangkat lunak, antarmuka web, dan operasional sistem informasi.</p>
+            <p class="edu-degree">S1 Teknik Informatika • Peminatan Multimedia — Lhokseumawe</p>
+            <p class="edu-note">Menyelesaikan studi sarjana dengan fokus pada multimedia, antarmuka web, operasional sistem, dan tugas akhir berbasis RAG.</p>
           </article>
 
           <article class="edu-card spotlight-card reveal" style="--delay: 0.1s;">
@@ -352,7 +441,7 @@
             </div>
             <h3>Universitas Mataram</h3>
             <p class="edu-degree">Pertukaran Mahasiswa Merdeka (PMM) — Mataram, Indonesia</p>
-            <p class="edu-note">Program pertukaran akademik lintas kampus pada bidang Teknik Informatika, memperluas adaptabilitas dan kolaborasi lintas daerah.</p>
+            <p class="edu-note">Program pertukaran akademik lintas kampus pada bidang Teknik Informatika untuk memperkuat kolaborasi dan adaptabilitas.</p>
           </article>
         </div>
       </div>
@@ -362,10 +451,10 @@
     <section id="contact" class="section border-top">
       <div class="container contact-grid">
         <div class="contact-info reveal">
-          <span class="section-index">04 / KONTAK</span>
+          <span class="section-index">05 / KONTAK</span>
           <h2 class="section-title">Mari Berdiskusi</h2>
           <p class="contact-desc">
-            Tersedia untuk posisi full-time, magang lanjutan, maupun proyek kolaborasi di bidang IT Support, Operasional TI, dan Frontend/UI/UX.
+            Tersedia untuk posisi full-time, magang lanjutan, maupun kolaborasi di bidang IT Support, Operasional TI, Multimedia, dan Frontend/UI/UX.
           </p>
 
           <div class="contact-links">
@@ -406,7 +495,7 @@
           </div>
           <div class="form-group">
             <label for="senderSubject">Topik</label>
-            <input type="text" id="senderSubject" placeholder="Peluang Kerja IT Support / UI/UX" required />
+            <input type="text" id="senderSubject" placeholder="Peluang Kerja IT Support / Multimedia / UI/UX" required />
           </div>
           <div class="form-group">
             <label for="senderMsg">Pesan</label>
@@ -431,7 +520,6 @@
     </div>
   </footer>
 
-  <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite">
     <i data-lucide="check-circle-2"></i>
     <span id="toastText">Email disalin ke clipboard</span>

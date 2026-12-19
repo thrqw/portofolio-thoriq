@@ -1,30 +1,57 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Inisialisasi Lucide Icons
+  // 1. Lucide Icons
   if (window.lucide) {
     lucide.createIcons();
   }
 
-  // 2. Navbar Border on Scroll & Mobile Menu
+  // 2. Theme Toggle (Light / Dark)
+  const root = document.documentElement;
+  const themeToggle = document.getElementById("themeToggle");
+  const themeLabel = document.getElementById("themeLabel");
+
+  const applyTheme = (theme) => {
+    const next = theme === "dark" ? "dark" : "light";
+    root.setAttribute("data-theme", next);
+    try {
+      localStorage.setItem("tw-theme", next);
+    } catch (_) {}
+    if (themeToggle) {
+      themeToggle.setAttribute("aria-pressed", String(next === "dark"));
+    }
+    if (themeLabel) {
+      themeLabel.textContent = next === "dark" ? "Terang" : "Gelap";
+    }
+  };
+
+  const currentTheme = root.getAttribute("data-theme") || "light";
+  applyTheme(currentTheme);
+
+  themeToggle?.addEventListener("click", () => {
+    const active = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    applyTheme(active === "dark" ? "light" : "dark");
+  });
+
+  // 3. Navbar Border & Mobile Menu
   const navbar = document.getElementById("navbar");
   const menuBtn = document.getElementById("menuBtn");
   const navMenu = document.getElementById("navMenu");
 
   window.addEventListener("scroll", () => {
-    navbar.classList.toggle("scrolled", window.scrollY > 12);
+    navbar?.classList.toggle("scrolled", window.scrollY > 12);
   }, { passive: true });
 
   menuBtn?.addEventListener("click", () => {
-    navMenu.classList.toggle("open");
+    navMenu?.classList.toggle("open");
   });
 
-  navMenu?.querySelectorAll("a").forEach(link => {
+  navMenu?.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => navMenu.classList.remove("open"));
   });
 
-  // 3. Editorial Scroll Reveal (Intersection Observer)
+  // 4. Scroll Reveal
   const revealEls = document.querySelectorAll(".reveal");
   const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
+    entries.forEach((entry) => {
       if (entry.isIntersecting) {
         entry.target.classList.add("visible");
         observer.unobserve(entry.target);
@@ -32,21 +59,18 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }, { threshold: 0.12 });
 
-  revealEls.forEach(el => observer.observe(el));
+  revealEls.forEach((el) => observer.observe(el));
 
-  // 4. Interactive Spotlight Effect on Cards
-  const spotlightCards = document.querySelectorAll(".spotlight-card");
-  spotlightCards.forEach(card => {
+  // 5. Spotlight Hover
+  document.querySelectorAll(".spotlight-card").forEach((card) => {
     card.addEventListener("mousemove", (e) => {
       const rect = card.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-      card.style.setProperty("--mouse-x", `${x}px`);
-      card.style.setProperty("--mouse-y", `${y}px`);
+      card.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
+      card.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
     });
   });
 
-  // 5. Subtle Custom Cursor (Desktop)
+  // 6. Subtle Custom Cursor (Desktop)
   const cursorDot = document.getElementById("cursorDot");
   if (cursorDot && window.matchMedia("(pointer: fine)").matches) {
     let mouseX = 0, mouseY = 0, dotX = 0, dotY = 0;
@@ -66,40 +90,38 @@ document.addEventListener("DOMContentLoaded", () => {
     };
     animateCursor();
 
-    const interactiveTargets = document.querySelectorAll("a, button, input, textarea, .spotlight-card");
-    interactiveTargets.forEach(el => {
+    document.querySelectorAll("a, button, input, textarea, .spotlight-card").forEach((el) => {
       el.addEventListener("mouseenter", () => cursorDot.classList.add("hovering"));
       el.addEventListener("mouseleave", () => cursorDot.classList.remove("hovering"));
     });
   }
 
-  // 6. Filter Kategori Pengalaman
+  // 7. Experience Filter Tabs
   const tabBtns = document.querySelectorAll(".tab-btn");
   const timelineItems = document.querySelectorAll(".timeline-item");
 
-  tabBtns.forEach(btn => {
+  tabBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
-      tabBtns.forEach(b => b.classList.remove("active"));
+      tabBtns.forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
 
       const filter = btn.dataset.filter;
-      timelineItems.forEach(item => {
+      timelineItems.forEach((item) => {
         const match = filter === "all" || item.dataset.category === filter;
         item.classList.toggle("hidden", !match);
-        if (match) {
-          item.classList.add("visible");
-        }
+        if (match) item.classList.add("visible");
       });
     });
   });
 
-  // 7. Copy Email + Toast Notification
+  // 8. Copy Email & Toast
   const copyBtn = document.getElementById("copyEmailBtn");
   const toast = document.getElementById("toast");
   const toastText = document.getElementById("toastText");
   let toastTimer;
 
   const showToast = (msg) => {
+    if (!toast || !toastText) return;
     toastText.textContent = msg;
     toast.classList.add("show");
     clearTimeout(toastTimer);
@@ -116,13 +138,13 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // 8. Form Kontak Langsung ke Mail Client
+  // 9. Quick Form via mailto
   const quickForm = document.getElementById("quickForm");
   quickForm?.addEventListener("submit", (e) => {
     e.preventDefault();
-    const name = document.getElementById("senderName").value.trim();
-    const subject = document.getElementById("senderSubject").value.trim();
-    const msg = document.getElementById("senderMsg").value.trim();
+    const name = document.getElementById("senderName")?.value.trim() || "";
+    const subject = document.getElementById("senderSubject")?.value.trim() || "";
+    const msg = document.getElementById("senderMsg")?.value.trim() || "";
 
     const body = `Halo Thoriq,\n\nPerkenalkan saya ${name}.\n\n${msg}`;
     window.location.href = `mailto:thoriqwijay@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
