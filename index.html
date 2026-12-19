@@ -1,453 +1,442 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thoriq Wijaya — IT Support &amp; Systems Specialist</title>
+  <title>Thoriq Wijaya — IT Support & UI/UX Frontend</title>
+  <meta name="description" content="Portofolio Thoriq Wijaya — Lulusan S1 Teknik Informatika dengan fokus pada IT Support, System Troubleshooting, dan UI/UX Frontend." />
   
-  <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   
-  <!-- AOS Animation Library -->
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
   
-  <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Ambient Background Glows -->
-  <div class="bg-orb orb-1"></div>
-  <div class="bg-orb orb-2"></div>
+  <!-- Subtle Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
 
-  <!-- NAVBAR -->
+  <!-- Navigation -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#home" class="logo">
-        <span class="logo-mark">TW</span>
-        <span class="logo-text">Thoriq Wijaya</span>
+      <a href="#home" class="brand">
+        <span class="brand-mark">TW</span>
+        <span class="brand-name">Thoriq Wijaya</span>
       </a>
-      
-      <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">
+
+      <button class="menu-btn" id="menuBtn" aria-label="Buka Menu">
         <i data-lucide="menu"></i>
       </button>
 
       <nav class="nav-menu" id="navMenu">
-        <a href="#about">Overview</a>
-        <a href="#skills">Expertise</a>
-        <a href="#cases">Case Studies</a>
-        <a href="#journey">Journey</a>
-        <a href="#contact" class="btn-nav">Let's Talk</a>
+        <a href="#expertise" class="nav-link">Keahlian</a>
+        <a href="#experience" class="nav-link">Pengalaman</a>
+        <a href="#education" class="nav-link">Pendidikan</a>
+        <a href="#contact" class="nav-cta">
+          <span>Hubungi</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
       </nav>
     </div>
   </header>
 
-  <!-- HERO SECTION -->
-  <section id="home" class="hero">
-    <div class="container hero-layout">
-      <div class="hero-content" data-aos="fade-up" data-aos-duration="800">
-        <div class="status-pill">
-          <span class="pulse-dot"></span>
-          Open for IT Support &amp; Technical Roles
-        </div>
-        
-        <h1>
-          Solving Technical Bottlenecks with <span class="text-gradient">Precision &amp; Clarity.</span>
-        </h1>
-        
-        <p class="hero-lead">
-          I'm <strong>Thoriq Wijaya</strong>, a 2026 Informatics Engineering graduate from Universitas Malikussaleh. I specialize in hardware &amp; network diagnostics, Windows OS optimization, and building structured digital support systems—backed by fluent English communication.
-        </p>
-
-        <div class="hero-cta-group">
-          <a href="#work" class="btn btn-emerald">
-            <span>View Troubleshooting Cases</span>
-            <i data-lucide="arrow-up-right"></i>
-          </a>
-          <a href="#contact" class="btn btn-glass">
-            <span>Contact Me</span>
-          </a>
-        </div>
-
-        <div class="hero-metrics">
-          <div class="metric">
-            <span class="metric-val">S.Kom</span>
-            <span class="metric-lbl">Informatics '26</span>
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main reveal">
+          <div class="availability-badge">
+            <span class="pulse-dot"></span>
+            <span>Terbuka untuk Peluang Kerja • Medan, Indonesia</span>
           </div>
-          <div class="metric-divider"></div>
-          <div class="metric">
-            <span class="metric-val">Fluent</span>
-            <span class="metric-lbl">English Proficiency</span>
-          </div>
-          <div class="metric-divider"></div>
-          <div class="metric">
-            <span class="metric-val">L1 / L2</span>
-            <span class="metric-lbl">IT Support Focus</span>
-          </div>
-        </div>
-      </div>
 
-      <!-- Visual Photo Frame & Floating Badges -->
-      <div class="hero-visual" data-aos="zoom-in" data-aos-duration="900" data-aos-delay="150">
-        <div class="photo-frame">
-          <!-- GANTI src di bawah ini dengan nama file foto kamu sendiri, misal: "foto-thoriq.jpg" -->
-       <img 
-  src="foto-thoriq.jpg" 
-  alt="Thoriq Wijaya IT Support Workspace" 
-  class="profile-img"
-/>
-          <div class="photo-overlay"></div>
-        </div>
+          <h1 class="hero-title">
+            Menjembatani keandalan sistem teknis dengan antarmuka web yang intuitif.
+          </h1>
 
-        <div class="float-card float-top">
-          <i data-lucide="wifi" class="icon-emerald"></i>
-          <div>
-            <strong>Hardware &amp; Wi-Fi</strong>
-            <span>Root-Cause Diagnostics</span>
-          </div>
-        </div>
-
-        <div class="float-card float-bottom">
-          <i data-lucide="cpu" class="icon-gold"></i>
-          <div>
-            <strong>Windows Tuning</strong>
-            <span>System Optimization</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BENTO OVERVIEW SECTION -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="eyebrow">01 / PROFILE &amp; APPROACH</span>
-        <h2>Bridging Technical Diagnostics &amp; Human Support</h2>
-      </div>
-
-      <div class="bento-grid">
-        <div class="bento-card bento-large" data-aos="fade-up" data-aos-delay="100">
-          <div class="bento-icon"><i data-lucide="shield-check"></i></div>
-          <h3>Methodical Problem-Solving Mindset</h3>
-          <p>
-            Great IT Support isn't just about fixing a broken connection—it's about preventing recurrence and keeping users productive. From isolating intermittent laptop Wi-Fi module failures and tuning sluggish Windows environments to developing a Retrieval-Augmented Generation (RAG) chatbot for my undergraduate thesis, I document every step clearly.
+          <p class="hero-desc">
+            Saya <strong>Thoriq Wijaya</strong>, lulusan S1 Teknik Informatika Universitas Malikussaleh (IPK 3,68/4,00). Berfokus pada <strong>IT Support</strong>, <strong>System Troubleshooting</strong>, dan <strong>Frontend UI/UX</strong> dengan pendekatan kerja yang terstruktur dan komunikatif.
           </p>
-          <p>
-            My internship at <strong>UPT Bahasa Universitas Malikussaleh</strong> and academic exchange at <strong>Universitas Mataram (PMM)</strong> honed my ability to translate complex technical workflows into intuitive digital experiences for non-technical users.
-          </p>
-        </div>
 
-        <div class="bento-card bento-photo" data-aos="fade-up" data-aos-delay="200">
-          <img 
-            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" 
-            alt="Hardware Circuit and Diagnostics" 
-          />
-          <div class="bento-photo-caption">
-            <span>Hardware &amp; OS Level</span>
-            <h4>Hands-On Troubleshooting</h4>
+          <div class="hero-actions">
+            <a href="#experience" class="btn-primary">
+              <span>Lihat Rekam Jejak</span>
+              <i data-lucide="arrow-down-right"></i>
+            </a>
+            <button type="button" class="btn-secondary" id="copyEmailBtn" data-email="thoriqwijay@gmail.com">
+              <i data-lucide="copy"></i>
+              <span>thoriqwijay@gmail.com</span>
+            </button>
           </div>
         </div>
 
-        <div class="bento-card bento-accent" data-aos="fade-up" data-aos-delay="250">
-          <div class="bento-icon gold"><i data-lucide="globe"></i></div>
-          <h3>Fluent English &amp; Clear Documentation</h3>
-          <p>
-            Comfortable reading vendor manuals, parsing system logs, writing Standard Operating Procedures (SOPs), and supporting international or bilingual teams.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SKILLS MATRIX -->
-  <section id="skills" class="section section-dark">
-    <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="eyebrow">02 / TECHNICAL STACK</span>
-        <h2>Core Competencies</h2>
-      </div>
-
-      <div class="skills-layout">
-        <div class="skill-panel" data-aos="fade-up" data-aos-delay="100">
-          <div class="panel-header">
-            <i data-lucide="wrench" class="icon-emerald"></i>
-            <h3>IT Support &amp; Infrastructure</h3>
-          </div>
-          <div class="skill-pills">
-            <span>Hardware Diagnostics</span>
-            <span>Wi-Fi / LAN Troubleshooting</span>
-            <span>Windows OS Optimization</span>
-            <span>Device Manager &amp; Drivers</span>
-            <span>DNS &amp; IP Config</span>
-            <span>Backup &amp; Recovery</span>
-            <span>SOP Documentation</span>
-          </div>
-        </div>
-
-        <div class="skill-panel" data-aos="fade-up" data-aos-delay="200">
-          <div class="panel-header">
-            <i data-lucide="code-2" class="icon-gold"></i>
-            <h3>Web &amp; Software Systems</h3>
-          </div>
-          <div class="skill-pills">
-            <span>HTML5 &amp; CSS3</span>
-            <span>JavaScript</span>
-            <span>Python</span>
-            <span>RAG Architecture</span>
-            <span>UI/UX Design (Figma)</span>
-            <span>Git &amp; GitHub</span>
-            <span>System Testing &amp; QA</span>
-          </div>
-        </div>
-
-        <div class="skill-panel" data-aos="fade-up" data-aos-delay="300">
-          <div class="panel-header">
-            <i data-lucide="users" class="icon-emerald"></i>
-            <h3>Operations &amp; Collaboration</h3>
-          </div>
-          <div class="skill-pills">
-            <span>English (Fluent)</span>
-            <span>Indonesian (Native)</span>
-            <span>Microsoft Office Suite</span>
-            <span>Google Workspace</span>
-            <span>Technical Communication</span>
-            <span>Public Speaking</span>
-            <span>Field Coordination</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CASE STUDIES & PROJECTS -->
-  <section id="cases" class="section">
-    <div class="container">
-      <div class="section-head flex-head" data-aos="fade-up">
-        <div>
-          <span class="eyebrow">03 / CASE STUDIES &amp; PROJECTS</span>
-          <h2>Practical Troubleshooting &amp; Builds</h2>
-        </div>
-        <div class="tabs">
-          <button class="tab-btn active" data-filter="all">All Work</button>
-          <button class="tab-btn" data-filter="support">IT Support</button>
-          <button class="tab-btn" data-filter="systems">Web &amp; Systems</button>
-        </div>
-      </div>
-
-      <div class="cases-grid">
-        <!-- Case 1: Wi-Fi Card -->
-        <article class="case-card" data-category="support" data-aos="fade-up" data-aos-delay="100">
-          <div class="case-media">
-            <img 
-              src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=900&q=80" 
-              alt="Network and Wi-Fi Hardware Diagnostics" 
-            />
-            <span class="case-badge emerald">Hardware &amp; Network</span>
-          </div>
-          <div class="case-body">
-            <h3>Intermittent Laptop Wi-Fi Card Recovery</h3>
-            <ul class="case-steps">
-              <li><strong>Issue:</strong> Wireless adapter randomly disconnected and vanished from OS network settings, forcing frequent restarts.</li>
-              <li><strong>Diagnosis:</strong> Checked error codes in <em>Device Manager</em>, audited Windows power-saving adapter policies, and inspected module seating.</li>
-              <li><strong>Fix &amp; Result:</strong> Reinstalled clean wireless drivers, disabled aggressive power-off states, and stabilized hardware antenna contact—eliminating dropouts completely.</li>
-            </ul>
-            <div class="case-tags">
-              <span>Device Manager</span>
-              <span>Driver Recovery</span>
-              <span>Wireless Diagnostics</span>
+        <aside class="hero-card reveal" style="--delay: 0.1s;">
+          <div class="profile-header">
+            <img src="foto-thoriq.jpg" alt="Foto Profil Thoriq Wijaya" class="profile-img" />
+            <div class="profile-meta">
+              <span class="mono-label">ID // 2026-GRAD</span>
+              <h2>Thoriq Wijaya</h2>
+              <p>S1 Teknik Informatika</p>
             </div>
           </div>
-        </article>
 
-        <!-- Case 2: Slow Laptop -->
-        <article class="case-card" data-category="support" data-aos="fade-up" data-aos-delay="200">
-          <div class="case-media">
-            <img 
-              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" 
-              alt="System Performance Monitoring and Optimization" 
-            />
-            <span class="case-badge emerald">OS Optimization</span>
+          <div class="profile-stats">
+            <div class="stat-item">
+              <i data-lucide="graduation-cap"></i>
+              <div>
+                <span class="stat-val">3,68 / 4,00</span>
+                <span class="stat-key">IPK Kumulatif</span>
+              </div>
+            </div>
+            <div class="stat-item">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <span class="stat-val">Medan, ID</span>
+                <span class="stat-key">Domisili Saat Ini</span>
+              </div>
+            </div>
+            <div class="stat-item">
+              <i data-lucide="languages"></i>
+              <div>
+                <span class="stat-val">ID / EN</span>
+                <span class="stat-key">Native & Fluent</span>
+              </div>
+            </div>
           </div>
-          <div class="case-body">
-            <h3>Windows Laptop Slow Performance Tuning</h3>
-            <ul class="case-steps">
-              <li><strong>Issue:</strong> Prolonged boot times, high idle disk/RAM load, and severe lag during multitasking.</li>
-              <li><strong>Diagnosis:</strong> Profiled background processes and startup impact via <em>Task Manager</em> while auditing storage bottlenecks.</li>
-              <li><strong>Fix &amp; Result:</strong> Disabled non-essential startup services, purged system caches, removed bloatware, and tuned power plans—restoring snappy boot and app responsiveness.</li>
-            </ul>
-            <div class="case-tags">
+        </aside>
+      </div>
+    </section>
+
+    <!-- EXPERTISE / SKILLS BENTO -->
+    <section id="expertise" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / KOMPETENSI</span>
+          <h2 class="section-title">Fokus Teknis & Perangkat Kerja</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1 -->
+          <article class="bento-card spotlight-card reveal">
+            <div class="card-icon">
+              <i data-lucide="cpu"></i>
+            </div>
+            <h3>IT Support & Troubleshooting</h3>
+            <p>Diagnosa dan penanganan gangguan perangkat keras, konfigurasi jaringan Wi-Fi/LAN, DNS, driver, serta optimalisasi performa sistem operasi Windows.</p>
+            <div class="tag-list">
               <span>Windows OS</span>
-              <span>Task Manager</span>
-              <span>Resource Tuning</span>
+              <span>Wi-Fi / LAN</span>
+              <span>DNS & Driver</span>
+              <span>Dokumentasi Sistem</span>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Project 3: RAG Thesis -->
-        <article class="case-card" data-category="systems" data-aos="fade-up" data-aos-delay="100">
-          <div class="case-media">
-            <img 
-              src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" 
-              alt="RAG Chatbot System Architecture" 
-            />
-            <span class="case-badge gold">Undergraduate Thesis &bull; 2026</span>
-          </div>
-          <div class="case-body">
-            <h3>RAG-Based Fiqh Shalat Educational Chatbot</h3>
-            <ul class="case-steps">
-              <li><strong>Scope:</strong> Built an educational web chatbot leveraging <em>Retrieval-Augmented Generation (RAG)</em> to answer Syafi'i jurisprudence queries accurately.</li>
-              <li><strong>Execution:</strong> Configured local server environments, structured the document retrieval pipeline, and conducted systematic debugging for reliable user output.</li>
-            </ul>
-            <div class="case-tags">
+          <!-- Card 2 -->
+          <article class="bento-card spotlight-card reveal" style="--delay: 0.08s;">
+            <div class="card-icon">
+              <i data-lucide="layout-template"></i>
+            </div>
+            <h3>UI/UX & Frontend Web</h3>
+            <p>Merancang hierarki informasi, alur pengguna yang ringkas, serta antarmuka web responsif yang mudah diakses untuk kebutuhan layanan digital.</p>
+            <div class="tag-list">
+              <span>HTML5 & CSS3</span>
+              <span>JavaScript</span>
               <span>Python</span>
-              <span>RAG Pipeline</span>
-              <span>Web Interface</span>
-              <span>Debugging</span>
+              <span>Figma</span>
             </div>
-          </div>
-        </article>
+          </article>
 
-        <!-- Project 4: UPT Bahasa -->
-        <article class="case-card" data-category="systems" data-aos="fade-up" data-aos-delay="200">
-          <div class="case-media">
-            <img 
-              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" 
-              alt="UPT Bahasa Digital Portal and Content" 
-            />
-            <span class="case-badge gold">Internship &bull; Unimal</span>
-          </div>
-          <div class="case-body">
-            <h3>UPT Bahasa Service Profile &amp; Digital Outreach</h3>
-            <ul class="case-steps">
-              <li><strong>Digital Portal:</strong> Designed structured digital profile layouts showcasing language services, TOEFL registration guides, and staff directories.</li>
-              <li><strong>Communication:</strong> Served as on-camera video talent and coordinated with staff to simplify service information for students and test takers.</li>
-            </ul>
-            <div class="case-tags">
-              <span>UI/UX Layout</span>
-              <span>Information Flow</span>
-              <span>Digital Media</span>
+          <!-- Card 3 -->
+          <article class="bento-card spotlight-card reveal" style="--delay: 0.16s;">
+            <div class="card-icon">
+              <i data-lucide="file-check-2"></i>
             </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- JOURNEY & LEADERSHIP -->
-  <section id="journey" class="section section-dark">
-    <div class="container">
-      <div class="section-head" data-aos="fade-up">
-        <span class="eyebrow">04 / EDUCATION, LEADERSHIP &amp; IMPACT</span>
-        <h2>Experience Timeline</h2>
-      </div>
-
-      <div class="journey-grid">
-        <!-- Column 1 -->
-        <div class="journey-col" data-aos="fade-up" data-aos-delay="100">
-          <h3 class="col-heading"><i data-lucide="graduation-cap"></i> Academic &amp; Internship</h3>
-          
-          <div class="j-item">
-            <span class="j-date">2022 – Nov 2026</span>
-            <h4>Universitas Malikussaleh</h4>
-            <p class="j-sub">B.Sc. in Informatics Engineering (Teknik Informatika)</p>
-            <p>Graduated with focus on software systems, networks, and RAG-based educational chatbot development.</p>
-          </div>
-
-          <div class="j-item">
-            <span class="j-date">Internship</span>
-            <h4>UPT Bahasa Universitas Malikussaleh</h4>
-            <p class="j-sub">Web &amp; Digital Content Support Intern</p>
-            <p>Built TOEFL &amp; language service digital displays, organized staff directories, and produced educational outreach videos.</p>
-          </div>
-
-          <div class="j-item">
-            <span class="j-date">Exchange Program</span>
-            <h4>Universitas Mataram (UNRAM) &mdash; Lombok</h4>
-            <p class="j-sub">Pertukaran Mahasiswa Merdeka (PMM)</p>
-            <p>Completed Informatics coursework and cross-regional collaborative projects in Mataram, NTB.</p>
-          </div>
+            <h3>Tata Kelola & Komunikasi Teknis</h3>
+            <p>Penyusunan SOP, dokumentasi administrasi, laporan pertanggungjawaban, serta koordinasi lintas tim dengan alur komunikasi yang jelas.</p>
+            <div class="tag-list">
+              <span>Technical Writing</span>
+              <span>Administrasi</span>
+              <span>Problem Solving</span>
+              <span>Teamwork</span>
+            </div>
+          </article>
         </div>
 
-        <!-- Column 2 -->
-        <div class="journey-col" data-aos="fade-up" data-aos-delay="200">
-          <h3 class="col-heading"><i data-lucide="award"></i> Governance &amp; Volunteering</h3>
-          
-          <div class="j-item">
-            <span class="j-date">Dec 2025</span>
-            <h4>Aceh Flood Disaster Response (Relawan Gesit &times; Kitabisa)</h4>
-            <p class="j-sub">Field Volunteer &mdash; North Aceh &amp; Takengon</p>
-            <p>Executed emergency aid distribution, beneficiary data logging, and field logistics coordination in disaster-affected zones.</p>
-          </div>
-
-          <div class="j-item">
-            <span class="j-date">2024 – 2025</span>
-            <h4>DPM Fakultas Teknik &mdash; Universitas Malikussaleh</h4>
-            <p class="j-sub">Member of Commission I (Legislation)</p>
-            <p>Drafted student legislative policies, performed organizational oversight, and coordinated across student bodies.</p>
-          </div>
-
-          <div class="j-item">
-            <span class="j-date">May 2025 &amp; 2024</span>
-            <h4>Faculty Event Leadership</h4>
-            <p class="j-sub">Head of Consumption (Ruang Legislatif, May 2025) &amp; Event Secretary (Makrab, 2024)</p>
-            <p>Managed vendor logistics, budgeting, formal correspondence, meeting minutes, and administrative archiving.</p>
-          </div>
-
-          <div class="j-item">
-            <span class="j-date">Jun 2024</span>
-            <h4>Social Contribution &mdash; Mangrove Conservation</h4>
-            <p class="j-sub">Environmental Volunteer &mdash; Bagek Kembar, Lombok</p>
-            <p>Participated in coastal mangrove reforestation and ecosystem preservation alongside local conservation teams.</p>
+        <!-- Tools Strip -->
+        <div class="tools-bar reveal">
+          <span class="mono-label">STACK & TOOLS:</span>
+          <div class="tools-items">
+            <span><i data-lucide="figma"></i> Figma</span>
+            <span><i data-lucide="git-branch"></i> Git & GitHub</span>
+            <span><i data-lucide="triangle"></i> Vercel</span>
+            <span><i data-lucide="file-spreadsheet"></i> MS Office & Google Workspace</span>
+            <span><i data-lucide="pen-tool"></i> Canva & CapCut</span>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="section">
-    <div class="container">
-      <div class="cta-box" data-aos="zoom-in">
-        <span class="eyebrow">05 / READY TO CONTRIBUTE</span>
-        <h2>Let's Connect for IT Support Opportunities</h2>
-        <p>
-          Available for MagangHub placements, IT Support roles, and technical operations teams. Reach out directly via email or LinkedIn.
-        </p>
-        <div class="cta-buttons">
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=thoriqwijay@gmail.com" target="_blank" rel="noopener" class="btn btn-emerald">
-            <i data-lucide="mail"></i>
-            <span>thoriqwijay@gmail.com</span>
-          </a>
-          <button type="button" class="btn btn-glass" id="copyBtn" data-email="thoriqwijay@gmail.com">
-            <i data-lucide="copy"></i>
-            <span>Copy Email</span>
+    <!-- EXPERIENCE & LEADERSHIP -->
+    <section id="experience" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / REKAM JEJAK</span>
+          <h2 class="section-title">Pengalaman Magang, Organisasi & Relawan</h2>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs reveal" role="tablist">
+          <button class="tab-btn active" data-filter="all">Semua (6)</button>
+          <button class="tab-btn" data-filter="magang">Kerja Praktek</button>
+          <button class="tab-btn" data-filter="organisasi">Organisasi & Panitia</button>
+          <button class="tab-btn" data-filter="relawan">Relawan</button>
+        </div>
+
+        <div class="timeline-list" id="experienceList">
+          <!-- Item 1: UPT Bahasa -->
+          <article class="timeline-item spotlight-card reveal" data-category="magang">
+            <div class="timeline-meta">
+              <span class="timeline-date">Sep 2024 – Jan 2025</span>
+              <span class="timeline-badge">Kerja Praktek</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <div class="icon-box"><i data-lucide="globe"></i></div>
+                <div>
+                  <h3>UPT Bahasa Universitas Malikussaleh</h3>
+                  <p class="timeline-sub">Lhokseumawe, Indonesia — UI/UX, Frontend & Operasional Layanan</p>
+                </div>
+              </div>
+              <ul class="clean-list">
+                <li>Merancang antarmuka web profil digital UPT Bahasa untuk menyajikan layanan kebahasaan, informasi tes TOEFL, alur pendaftaran, dan direktori staf.</li>
+                <li>Menyederhanakan hierarki navigasi dan pembaruan jadwal layanan agar mahasiswa lebih cepat menemukan informasi administratif.</li>
+                <li>Memproduksi materi visual pendukung serta video informasi jadwal kegiatan untuk kanal publikasi resmi UPT Bahasa.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 2: DPM Teknik -->
+          <article class="timeline-item spotlight-card reveal" data-category="organisasi">
+            <div class="timeline-meta">
+              <span class="timeline-date">2024 – 2025</span>
+              <span class="timeline-badge">Organisasi</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <div class="icon-box"><i data-lucide="scale"></i></div>
+                <div>
+                  <h3>Anggota Komisi I (Bidang Legislasi) — DPM Teknik</h3>
+                  <p class="timeline-sub">Universitas Malikussaleh</p>
+                </div>
+              </div>
+              <ul class="clean-list">
+                <li>Mengkaji, merumuskan, dan menyusun draf peraturan serta produk legislasi mahasiswa tingkat Fakultas Teknik secara sistematis.</li>
+                <li>Menjalankan fungsi pengawasan, menampung aspirasi mahasiswa, dan berkoordinasi lintas komisi untuk menjaga tata kelola organisasi.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 3: Ruang Legislatif -->
+          <article class="timeline-item spotlight-card reveal" data-category="organisasi">
+            <div class="timeline-meta">
+              <span class="timeline-date">Mei 2025</span>
+              <span class="timeline-badge">Kepanitiaan</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <div class="icon-box"><i data-lucide="clipboard-list"></i></div>
+                <div>
+                  <h3>Ketua Divisi Konsumsi — Ruang Legislatif</h3>
+                  <p class="timeline-sub">Talkshow Lembaga Legislatif Teknik, Universitas Malikussaleh</p>
+                </div>
+              </div>
+              <ul class="clean-list">
+                <li>Merencanakan kebutuhan, estimasi anggaran, dan koordinasi vendor katering untuk pembicara, tamu undangan, panitia, dan peserta.</li>
+                <li>Mengatur distribusi logistik konsumsi di lapangan secara tepat waktu agar alur acara berjalan sesuai jadwal.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 4: Sekretaris Makrab -->
+          <article class="timeline-item spotlight-card reveal" data-category="organisasi">
+            <div class="timeline-meta">
+              <span class="timeline-date">Des 2024</span>
+              <span class="timeline-badge">Kepanitiaan</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <div class="icon-box"><i data-lucide="folder-kanban"></i></div>
+                <div>
+                  <h3>Sekretaris Panitia — Malam Keakraban (MAKRAB)</h3>
+                  <p class="timeline-sub">Universitas Malikussaleh</p>
+                </div>
+              </div>
+              <ul class="clean-list">
+                <li>Mengelola administrasi kesekretariatan meliputi proposal kegiatan, surat-menyurat resmi, notulensi rapat, hingga laporan pertanggungjawaban (LPJ).</li>
+                <li>Mengarsipkan data peserta, panitia, dan dokumen perizinan kegiatan secara terstruktur.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 5: Relawan Banjir Aceh -->
+          <article class="timeline-item spotlight-card reveal" data-category="relawan">
+            <div class="timeline-meta">
+              <span class="timeline-date">Jan 2025</span>
+              <span class="timeline-badge">Relawan Lapangan</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <div class="icon-box"><i data-lucide="heart-handshake"></i></div>
+                <div>
+                  <h3>Aksi Tanggap Bencana Banjir Aceh — Relawan Gesit</h3>
+                  <p class="timeline-sub">Aceh Utara & Takengon, Indonesia</p>
+                </div>
+              </div>
+              <ul class="clean-list">
+                <li>Terjun langsung menyalurkan bantuan logistik dan kebutuhan darurat bagi warga terdampak di Aceh Utara dan Takengon.</li>
+                <li>Melakukan pendataan penerima manfaat serta pengemasan paket bantuan agar distribusi berjalan cepat dan tepat sasaran.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Item 6: Relawan Mangrove Lombok -->
+          <article class="timeline-item spotlight-card reveal" data-category="relawan">
+            <div class="timeline-meta">
+              <span class="timeline-date">Mei 2024</span>
+              <span class="timeline-badge">Kontribusi Sosial</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-head">
+                <div class="icon-box"><i data-lucide="sprout"></i></div>
+                <div>
+                  <h3>Relawan Lingkungan — Konservasi Pesisir</h3>
+                  <p class="timeline-sub">Bagek Kembar, Lombok, Indonesia</p>
+                </div>
+              </div>
+              <ul class="clean-list">
+                <li>Berpartisipasi dalam penanaman bibit mangrove dan pelestarian ekosistem pesisir bersama pengelola kawasan dan panitia program.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & PROGRAM -->
+    <section id="education" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 / AKADEMIK</span>
+          <h2 class="section-title">Pendidikan & Pertukaran Mahasiswa</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card spotlight-card reveal">
+            <div class="edu-top">
+              <span class="mono-label">SEPT 2022 – NOV 2026</span>
+              <span class="gpa-pill">IPK 3,68 / 4,00</span>
+            </div>
+            <h3>Universitas Malikussaleh</h3>
+            <p class="edu-degree">S1 Teknik Informatika — Lhokseumawe, Indonesia</p>
+            <p class="edu-note">Menyelesaikan studi sarjana dengan fokus pada rekayasa perangkat lunak, antarmuka web, dan operasional sistem informasi.</p>
+          </article>
+
+          <article class="edu-card spotlight-card reveal" style="--delay: 0.1s;">
+            <div class="edu-top">
+              <span class="mono-label">FEB 2024 – JUL 2024</span>
+              <span class="gpa-pill">Kemendikbudristek</span>
+            </div>
+            <h3>Universitas Mataram</h3>
+            <p class="edu-degree">Pertukaran Mahasiswa Merdeka (PMM) — Mataram, Indonesia</p>
+            <p class="edu-note">Program pertukaran akademik lintas kampus pada bidang Teknik Informatika, memperluas adaptabilitas dan kolaborasi lintas daerah.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section border-top">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-index">04 / KONTAK</span>
+          <h2 class="section-title">Mari Berdiskusi</h2>
+          <p class="contact-desc">
+            Tersedia untuk posisi full-time, magang lanjutan, maupun proyek kolaborasi di bidang IT Support, Operasional TI, dan Frontend/UI/UX.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:thoriqwijay@gmail.com" class="contact-row">
+              <div class="icon-box"><i data-lucide="mail"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-val">thoriqwijay@gmail.com</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="row-arrow"></i>
+            </a>
+
+            <a href="https://wa.me/6281265151704" target="_blank" rel="noopener" class="contact-row">
+              <div class="icon-box"><i data-lucide="phone"></i></div>
+              <div>
+                <span class="contact-label">WhatsApp / Telepon</span>
+                <span class="contact-val">+62 812-6515-1704</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="row-arrow"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/thoriq-wijaya/" target="_blank" rel="noopener" class="contact-row">
+              <div class="icon-box"><i data-lucide="linkedin"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-val">linkedin.com/in/thoriq-wijaya</span>
+              </div>
+              <i data-lucide="arrow-up-right" class="row-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="quickForm" style="--delay: 0.1s;">
+          <h3>Kirim Pesan Langsung</h3>
+          <div class="form-group">
+            <label for="senderName">Nama / Instansi</label>
+            <input type="text" id="senderName" placeholder="Contoh: HRD PT Maju Bersama" required />
+          </div>
+          <div class="form-group">
+            <label for="senderSubject">Topik</label>
+            <input type="text" id="senderSubject" placeholder="Peluang Kerja IT Support / UI/UX" required />
+          </div>
+          <div class="form-group">
+            <label for="senderMsg">Pesan</label>
+            <textarea id="senderMsg" rows="4" placeholder="Tuliskan detail singkat kebutuhan atau jadwal diskusi..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">
+            <span>Kirim via Email</span>
+            <i data-lucide="send"></i>
           </button>
-          <a href="https://www.linkedin.com/in/thoriq-wijaya-a75793240/" target="_blank" rel="noopener" class="btn btn-glass">
-            <i data-lucide="linkedin"></i>
-            <span>LinkedIn</span>
-          </a>
-          <a href="https://github.com/thrqw" target="_blank" rel="noopener" class="btn btn-glass">
-            <i data-lucide="github"></i>
-            <span>GitHub</span>
-          </a>
-        </div>
-        <span class="copy-toast" id="copyToast"></span>
+        </form>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 Thoriq Wijaya. Crafted with precision.</p>
-      <a href="#home" class="back-top">Back to top &uarr;</a>
+      <p>© 2026 Thoriq Wijaya. Medan, Indonesia.</p>
+      <a href="#home" class="back-top">
+        <span>Kembali ke atas</span>
+        <i data-lucide="arrow-up"></i>
+      </a>
     </div>
   </footer>
 
-  <!-- Lucide Icons & AOS Scripts -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <i data-lucide="check-circle-2"></i>
+    <span id="toastText">Email disalin ke clipboard</span>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
