@@ -53,7 +53,7 @@
 
       <nav class="nav-menu" id="navMenu">
         <a href="#expertise" class="nav-link">Keahlian</a>
-        <a href="#thesis" class="nav-link">Skripsi RAG</a>
+        <a href="#work" class="nav-link">Skripsi RAG</a>
         <a href="#experience" class="nav-link">Pengalaman</a>
         <a href="#education" class="nav-link">Pendidikan</a>
         <a href="#contact" class="nav-cta">
@@ -66,31 +66,28 @@
 
   <main>
     <!-- HERO SECTION -->
-    <section id="home" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-main reveal">
-          <div class="availability-badge">
-            <span class="pulse-dot"></span>
-            <span>Terbuka untuk Peluang Kerja • Medan, Indonesia</span>
-          </div>
-
-          <h1 class="hero-title">
-            Menjembatani keandalan sistem teknis dengan antarmuka web yang intuitif.
-          </h1>
-
-          <p class="hero-desc">
-            Saya <strong>Thoriq Wijaya</strong>, lulusan S1 Teknik Informatika Universitas Malikussaleh peminatan <strong>Multimedia</strong> (IPK 3,75/4,00). Berfokus pada <strong>IT Support</strong>, <strong>System Troubleshooting</strong>, dan <strong>Frontend UI/UX</strong> dengan komunikasi teknis yang rapi.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#thesis" class="btn-primary">
-              <span>Lihat Skripsi RAG</span>
+              <div class="hero-actions">
+            <a href="#work" class="btn-primary">
+              <span>Lihat Karya & Bukti</span>
               <i data-lucide="arrow-down-right"></i>
+            </a>
+            <a href="CV-Thoriq-Wijaya-2026.pdf" target="_blank" rel="noopener" class="btn-secondary">
+              <i data-lucide="file-text"></i>
+              <span>Buka / Unduh CV</span>
             </a>
             <button type="button" class="btn-secondary" id="copyEmailBtn" data-email="thoriqwijay@gmail.com">
               <i data-lucide="copy"></i>
-              <span>thoriqwijay@gmail.com</span>
+              <span>Salin Email</span>
             </button>
+          </div>
+
+          <div class="role-strip">
+            <span class="mono-label">TARGET PERAN</span>
+            <div class="role-pills">
+              <span><i data-lucide="wrench"></i> IT Support & Troubleshooting</span>
+              <span><i data-lucide="clapperboard"></i> Multimedia & Konten</span>
+              <span><i data-lucide="panels-top-left"></i> Frontend & UI/UX</span>
+            </div>
           </div>
         </div>
 
@@ -131,150 +128,82 @@
       </div>
     </section>
 
-    <!-- EXPERTISE / SKILLS BENTO -->
-    <section id="expertise" class="section border-top">
+    <!-- KARYA & BUKTI (SKRIPSI RINGKAS + UPT BAHASA + TAUTAN CEPAT) -->
+    <section id="work" class="section border-top">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-index">01 / KOMPETENSI</span>
-          <h2 class="section-title">Fokus Teknis, Multimedia & Perangkat Kerja</h2>
+          <span class="section-index">02 / KARYA & BUKTI</span>
+          <h2 class="section-title">Skripsi, Sistem Kerja Praktek & Akses Cepat</h2>
         </div>
 
-        <div class="bento-grid">
-          <article class="bento-card spotlight-card reveal">
-            <div class="card-icon">
-              <i data-lucide="cpu"></i>
+        <div class="work-grid">
+          <!-- Skripsi Ringkas -->
+          <article class="work-card spotlight-card reveal">
+            <div class="work-top">
+              <div class="icon-box"><i data-lucide="book-open-check"></i></div>
+              <span class="mono-label">SKRIPSI • RAG PWA</span>
             </div>
-            <h3>IT Support & Troubleshooting</h3>
-            <p>Diagnosa perangkat keras, jaringan Wi-Fi/LAN, DNS, driver, serta optimalisasi performa sistem operasi Windows.</p>
-            <div class="tag-list">
-              <span>Windows OS</span>
-              <span>Wi-Fi / LAN</span>
-              <span>DNS & Driver</span>
-              <span>Dokumentasi Sistem</span>
+            <h3>Tanya Jawab Fikih Shalat Mazhab Syafi'i</h3>
+            <p class="work-desc">
+              Sistem tanya jawab berbasis RAG agar jawaban merujuk kitab fikih Syafi'i dan lebih terkunci pada konteks.
+            </p>
+            <div class="mini-metrics">
+              <div><strong>70,00%</strong><span>Precision@4</span></div>
+              <div><strong>91,97%</strong><span>Cosine Sim</span></div>
+              <div><strong>FastAPI</strong><span>Qwen2.5:3b</span></div>
             </div>
-          </article>
-
-          <article class="bento-card spotlight-card reveal" style="--delay: 0.08s;">
-            <div class="card-icon">
-              <i data-lucide="layout-template"></i>
-            </div>
-            <h3>Multimedia, UI/UX & Frontend</h3>
-            <p>Merancang hierarki informasi, antarmuka web responsif, materi visual, serta video informasi layanan yang terstruktur.</p>
-            <div class="tag-list">
-              <span>HTML5 & CSS3</span>
-              <span>JavaScript</span>
-              <span>Python</span>
-              <span>Figma</span>
+            <div class="work-note">
+              <i data-lucide="shield-check"></i>
+              <span>Arsip & ringkasan evaluasi siap dibagikan saat sesi rekrutmen.</span>
             </div>
           </article>
 
-          <article class="bento-card spotlight-card reveal" style="--delay: 0.16s;">
-            <div class="card-icon">
-              <i data-lucide="file-check-2"></i>
+          <!-- Karya Lain: UPT Bahasa -->
+          <article class="work-card spotlight-card reveal" style="--delay: 0.08s;">
+            <div class="work-top">
+              <div class="icon-box"><i data-lucide="monitor-check"></i></div>
+              <span class="mono-label">KERJA PRAKTEK • UNIMAL</span>
             </div>
-            <h3>Tata Kelola & Komunikasi Teknis</h3>
-            <p>Penyusunan draf regulasi, administrasi kegiatan, LPJ, serta koordinasi lintas tim dengan alur kerja yang jelas.</p>
+            <h3>Sistem Informasi Profil & Pendaftaran TOEFL UPT Bahasa</h3>
+            <p class="work-desc">
+              Perancangan antarmuka profil layanan, alur informasi tes TOEFL, pembaruan jadwal, dan materi visual publikasi.
+            </p>
             <div class="tag-list">
-              <span>Technical Writing</span>
-              <span>Administrasi</span>
-              <span>Problem Solving</span>
-              <span>Teamwork</span>
+              <span>UI/UX & Frontend</span>
+              <span>Alur Pendaftaran</span>
+              <span>Dokumentasi</span>
+            </div>
+            <div class="work-note">
+              <i data-lucide="check"></i>
+              <span>Dirancang untuk mempermudah akses administrasi mahasiswa.</span>
             </div>
           </article>
         </div>
 
-        <div class="tools-bar reveal">
-          <span class="mono-label">STACK & TOOLS:</span>
-          <div class="tools-items">
-            <span><i data-lucide="figma"></i> Figma</span>
-            <span><i data-lucide="git-branch"></i> Git & GitHub</span>
-            <span><i data-lucide="triangle"></i> Vercel</span>
-            <span><i data-lucide="file-spreadsheet"></i> MS Office & Google Workspace</span>
-            <span><i data-lucide="film"></i> Canva & CapCut</span>
+        <!-- Tautan Bukti Cepat -->
+        <div class="proof-bar reveal">
+          <div class="proof-copy">
+            <span class="mono-label">BUKTI CEPAT</span>
+            <p>Akses dokumen utama & profil yang siap dibuka rekruter.</p>
+          </div>
+          <div class="proof-links">
+            <a href="CV-Thoriq-Wijaya-2026.pdf" target="_blank" rel="noopener" class="proof-btn">
+              <i data-lucide="file-down"></i>
+              <span>CV (PDF)</span>
+            </a>
+            <a href="https://www.linkedin.com/in/thoriq-wijaya/" target="_blank" rel="noopener" class="proof-btn">
+              <i data-lucide="linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://thrqw.github.io/portofolio-thoriq/" target="_blank" rel="noopener" class="proof-btn">
+              <i data-lucide="globe"></i>
+              <span>Web Portofolio</span>
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- THESIS / RAG SHOWCASE (ICON-DRIVEN) -->
-    <section id="thesis" class="section border-top">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-index">02 / SKRIPSI & SISTEM</span>
-          <h2 class="section-title">Sistem Tanya Jawab Edukasi Fikih Shalat Mazhab Syafi'i (RAG)</h2>
-        </div>
-
-        <div class="thesis-panel spotlight-card reveal">
-          <div class="thesis-top">
-            <div class="thesis-title-wrap">
-              <div class="icon-box icon-box-lg"><i data-lucide="book-open-check"></i></div>
-              <div>
-                <span class="mono-label">TUGAS AKHIR • PWA + FASTAPI + LLM LOKAL</span>
-                <h3>Perancangan dan Implementasi Sistem Tanya Jawab Edukasi Fikih Shalat Mazhab Syafi'i Berbasis Retrieval-Augmented Generation</h3>
-              </div>
-            </div>
-          </div>
-
-          <p class="thesis-desc">
-            Aplikasi web progresif (PWA) untuk menjawab pertanyaan fikih shalat berbasis rujukan kitab Mazhab Syafi'i (<em>Safinatun Najah</em>, <em>Taqrib</em>, dan <em>Fathul Qarib</em>) dengan membatasi jawaban pada konteks dokumen yang terambil guna menekan halusinasi model.
-          </p>
-
-          <div class="metrics-strip">
-            <div class="metric-box">
-              <i data-lucide="target"></i>
-              <div>
-                <span class="metric-val">70,00%</span>
-                <span class="metric-lbl">Precision@4</span>
-              </div>
-            </div>
-            <div class="metric-box">
-              <i data-lucide="activity"></i>
-              <div>
-                <span class="metric-val">91,97%</span>
-                <span class="metric-lbl">Cosine Similarity</span>
-              </div>
-            </div>
-            <div class="metric-box">
-              <i data-lucide="layers"></i>
-              <div>
-                <span class="metric-val">251 Chunks</span>
-                <span class="metric-lbl">Size 1000 • Overlap 200</span>
-              </div>
-            </div>
-            <div class="metric-box">
-              <i data-lucide="clipboard-check"></i>
-              <div>
-                <span class="metric-val">20 Kueri</span>
-                <span class="metric-lbl">Set Evaluasi Uji</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pipeline-grid">
-            <div class="pipe-step">
-              <span class="mono-label">01 / INGEST</span>
-              <strong>Chunking Corpus</strong>
-              <p>Ekstraksi & pemecahan kitab rujukan fikih Syafi'i.</p>
-            </div>
-            <div class="pipe-step">
-              <span class="mono-label">02 / VECTOR</span>
-              <strong>ChromaDB + E5</strong>
-              <p>Embedding <code>multilingual-e5-base</code> untuk pencarian semantik.</p>
-            </div>
-            <div class="pipe-step">
-              <span class="mono-label">03 / ORCHESTRATION</span>
-              <strong>LangChain & FastAPI</strong>
-              <p>Penyusunan konteks terstruktur & endpoint layanan.</p>
-            </div>
-            <div class="pipe-step">
-              <span class="mono-label">04 / GENERATION</span>
-              <strong>Qwen2.5:3b (PWA)</strong>
-              <p>Sintesis jawaban edukatif pada antarmuka mobile-ready.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- EXPERIENCE & LEADERSHIP -->
     <section id="experience" class="section border-top">
