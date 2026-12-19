@@ -933,3 +933,66 @@ code {
   }
   .nav-menu.open { display: flex; }
 }
+
+/* Rapikan blok tambahan di akhir style.css */
+.role-focus-note {
+  width: 100%;
+  font-size: 0.82rem;
+  color: var(--text-subtle);
+  margin-top: 2px;
+}
+
+.section-subtitle {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.inline-link {
+  color: var(--accent-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.status-pill {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.form-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.form-actions .btn-primary {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 680px) {
+  .toast {
+    left: 24px;
+    right: 24px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .form-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .proof-links {
+    width: 100%;
+  }
+
+  .proof-btn {
+    flex: 1 1 calc(50% - 5px);
+    justify-content: center;
+  }
+}

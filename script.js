@@ -138,16 +138,51 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // 9. Quick Form via mailto
+  // 9. Quick Form via mailto, WhatsApp & Copy Summary
   const quickForm = document.getElementById("quickForm");
+  const sendWaBtn = document.getElementById("sendWaBtn");
+  const copySummaryBtn = document.getElementById("copySummaryBtn");
+
+  const buildMessage = () => {
+    const name = document.getElementById("senderName")?.value.trim() || "";
+    const subject = document.getElementById("senderSubject")?.value.trim() || "Peluang Kerja / Diskusi";
+    const msg = document.getElementById("senderMsg")?.value.trim() || "";
+    const text = `Halo Thoriq, saya ${name}.\nTopik: ${subject}\n\n${msg}`;
+    return { name, subject, msg, text };
+  };
+
+  const validateForm = ({ name, msg }) => {
+    if (!name || !msg) {
+      showToast("Lengkapi Nama/Instansi dan Pesan terlebih dahulu");
+      return false;
+    }
+    return true;
+  };
+
   quickForm?.addEventListener("submit", (e) => {
     e.preventDefault();
-    const name = document.getElementById("senderName")?.value.trim() || "";
-    const subject = document.getElementById("senderSubject")?.value.trim() || "";
-    const msg = document.getElementById("senderMsg")?.value.trim() || "";
-
-    const body = `Halo Thoriq,\n\nPerkenalkan saya ${name}.\n\n${msg}`;
-    window.location.href = `mailto:thoriqwijay@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const data = buildMessage();
+    if (!validateForm(data)) return;
+    window.location.href = `mailto:thoriqwijay@gmail.com?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(data.text)}`;
     showToast("Membuka aplikasi email...");
+  });
+
+  sendWaBtn?.addEventListener("click", () => {
+    const data = buildMessage();
+    if (!validateForm(data)) return;
+    const url = `https://wa.me/6281265151704?text=${encodeURIComponent(data.text)}`;
+    window.open(url, "_blank", "noopener");
+    showToast("Membuka WhatsApp...");
+  });
+
+  copySummaryBtn?.addEventListener("click", async () => {
+    const data = buildMessage();
+    if (!validateForm(data)) return;
+    try {
+      await navigator.clipboard.writeText(data.text);
+      showToast("Ringkasan pesan disalin");
+    } catch {
+      showToast("Gagal menyalin pesan");
+    }
   });
 });
